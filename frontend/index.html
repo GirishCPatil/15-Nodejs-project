@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>DB Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <div class="sidebar">
+    <h3>Tables</h3>
+    <ul id="tableList"></ul>
+    <button id="createTableBtn">+ Create new table</button>
+  </div>
+
+  <div class="content">
+    <h2 id="tableTitle"></h2>
+    <button id="insertBtn" style="display:none;">Insert record</button>
+    <div id="tableData"></div>
+  </div>
+
+</div>
+
+<!-- Create Table Modal -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <span id="closeModal">X</span>
+
+    <h3>Create Table</h3>
+
+    <input id="tableName" placeholder="Table name" />
+
+    <div id="columns">
+      <div class="column">
+        <input placeholder="Field name" />
+        <input placeholder="Type (string/int)" />
+      </div>
+    </div>
+
+    <button id="addColumn">Add another field</button>
+    <button id="createTable">Create Table</button>
+  </div>
+</div>
+<!-- Insert Record Modal -->
+<div id="insertModal" class="modal">
+  <div class="modal-content">
+    <span id="closeInsert">X</span>
+    <h3>Add Record</h3>
+    <div id="insertFields"></div>
+    <button id="saveRecord">Save</button>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+<script src="index.js"></script>
+
+</body>
+</html>

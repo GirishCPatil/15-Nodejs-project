@@ -1,0 +1,49 @@
+body {
+  font-family: Arial;
+}
+
+.container {
+  display: flex;
+}
+
+.sidebar {
+  width: 250px;
+  border-right: 1px solid #ccc;
+  padding: 10px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  cursor: pointer;
+  margin: 5px 0;
+}
+
+.content {
+  flex: 1;
+  padding: 20px;
+}
+
+button {
+  background: orange;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+}
+
+.modal-content {
+  background: #fff;
+  padding: 20px;
+  width: 400px;
+  margin: 100px auto;
+}
